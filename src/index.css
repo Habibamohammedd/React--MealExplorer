@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #eee;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* overlay */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  display: none;
+  z-index: 999;
+}
+header {
+  background-color: orangered;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  border-radius: 5px;
+  color: white;
+  width: 100%;
+  margin: auto;
+}
+
+header .search-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.title {
+  margin-bottom: 10px;
+  font-size: 37px;
+}
+.par {
+  font-size: 17.5px;
+}
+
+header select {
+  padding: 5px;
+  width: 200px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 10px;
+}
+#selectFood {
+  padding: 7px;
+  width: 17%;
+}
+
+/* CONTENT */
+main.content {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px;
+}
+
+main .card {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 5px;
+  width: 300px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+main .card:hover {
+  transform: scale(1.03);
+}
+
+main .card img {
+  width: 100%;
+  height: 200px;
+  border-radius: 5px 5px 0 0;
+  object-fit: cover;
+}
+
+.information {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  max-height: 90vh;
+  overflow-y: auto;
+  z-index: 20;
+}
+
+/* MealDetails container */
+section.information {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  z-index: 20;
+}
+
+section.information h3 {
+  border-bottom: 2px solid orangered;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+section.information img {
+  width: 400px;
+  max-width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* Style for ingredients */
+section.information p {
+  margin: 5px 0;
+  line-height: 1.4;
+}
+section.information button {
+  background-color: orangered;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+section.information button:hover {
+  background-color: darkred;
+  transform: scale(1.05);
+}
+
+section.information button:active {
+  transform: scale(0.95);
+}
